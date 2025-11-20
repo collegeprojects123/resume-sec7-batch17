@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+*/node_modules/
+*.npm
+.npm
+npm-debug.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Vite
+.vite/
+
+# MongoDB
+*.db
+.mongod
